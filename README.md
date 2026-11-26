@@ -1,1 +1,3 @@
-there is nothing interesting here.
+Aramızdan zaman geçti, bana ne gördüğünü anlat...
+Geçmişte konuştuğumuz o anı zihninde canlı tut.
+O kadar da uzak değil... Hâlâ senin ve benim için onu yeniden yakalayabilirim.
